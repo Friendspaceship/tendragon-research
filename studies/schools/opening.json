@@ -1,0 +1,21 @@
+{
+  "question": "What could a headteacher reasonably infer from a school AI product appearing on the proposed list?",
+  "source": {
+    "label": "UK Parliament, House of Lords, Hansard, 26 October 2026, vol. 860, Artificial Intelligence Tools: Schools",
+    "url": "https://hansard.parliament.uk/Lords/2026-10-26/debates/BFD7956A-A455-46D7-A4F8-759400378B45/ArtificialIntelligenceToolsSchools",
+    "locator": "Oral question at 2.52 pm. Pairs numbered here in speaking order. A letter identifies a questioner. The same education minister replies throughout.",
+    "format": "Short editorial summaries. Quotation marks identify exact words. Work from this packet alone during the reading.",
+    "credit": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0.",
+    "licence": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/"
+  },
+  "evidence": [
+    {
+      "pair": 1,
+      "questioner": "A",
+      "question": "Will schools get one approved list covering safeguarding and data protection?",
+      "minister": "Consultation on higher-risk products is planned. A list would identify certified child-facing generative AI meeting safety criteria."
+    }
+  ],
+  "task": "Write a short briefing based on the exchange supplied. Distinguish what the questioner requests from what the minister offers. Cite the pair and speaker. Give a credible alternative reading and one detail that could decide between them.",
+  "review": "Compare the two readings against the supplied exchange. State the best reason for each, what remains open and what you would look for next. Keep the decision with the researcher."
+}

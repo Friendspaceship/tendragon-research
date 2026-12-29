@@ -1,0 +1,63 @@
+{
+  "question": "What could a headteacher reasonably infer from a school AI product appearing on the proposed list?",
+  "source": {
+    "label": "UK Parliament, House of Lords, Hansard, 26 October 2026, vol. 860, Artificial Intelligence Tools: Schools",
+    "url": "https://hansard.parliament.uk/Lords/2026-10-26/debates/BFD7956A-A455-46D7-A4F8-759400378B45/ArtificialIntelligenceToolsSchools",
+    "locator": "Oral question at 2.52 pm. Pairs numbered here in speaking order. A letter identifies a questioner. The same education minister replies throughout.",
+    "format": "Short editorial summaries. Quotation marks identify exact words. Work from this packet alone during the reading.",
+    "credit": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0.",
+    "licence": "https://www.parliament.uk/site-information/copyright/open-parliament-licence/"
+  },
+  "evidence": [
+    {
+      "pair": 1,
+      "questioner": "A",
+      "question": "Will schools get one approved list covering safeguarding and data protection?",
+      "minister": "Consultation on higher-risk products is planned. A list would identify certified child-facing generative AI meeting safety criteria."
+    },
+    {
+      "pair": 2,
+      "questioner": "A",
+      "question": "What support is available now?",
+      "minister": "Standards have been updated. Certification could simplify checks."
+    },
+    {
+      "pair": 3,
+      "questioner": "B",
+      "question": "When will consultation start? Will assessment be independent?",
+      "minister": "Consultation is intended this autumn. A reply on benchmarks will follow."
+    },
+    {
+      "pair": 4,
+      "questioner": "C",
+      "question": "Will government adopt a “human flourishing test” asking whether tools improve learning and agency?",
+      "minister": "“Of course, he is right.” Protection and promotion matter. Certification would identify products meeting standards. Existing standards address learning and independent thought."
+    },
+    {
+      "pair": 5,
+      "questioner": "D",
+      "question": "Who will inspect schools?",
+      "minister": "Inspectors oversee safeguarding. Certification belongs elsewhere."
+    },
+    {
+      "pair": 6,
+      "questioner": "E",
+      "question": "How will overuse be addressed?",
+      "minister": "Pursue opportunities alongside safeguards for development."
+    },
+    {
+      "pair": 7,
+      "questioner": "F",
+      "question": "Could parents get effectiveness ratings for particular needs?",
+      "minister": "Parents may see certification. Guidance on screen use is being prepared."
+    },
+    {
+      "pair": 8,
+      "questioner": "G",
+      "question": "Does digital baseline assessment conflict with screen guidance?",
+      "minister": "The assessment is brief and teacher-supervised."
+    }
+  ],
+  "task": "Reconstruct the exchange in order. Cite pair numbers and speakers for your strongest reading and its best rival. Identify a later reply that matters for your conclusion and explain why. State what can and cannot go into the briefing. A conclusion may stand or change.",
+  "review": "Compare the reasoning in the two accounts. Trace one disputed inference from the question that raised it to the minister’s reply and any later evidence. Check speaker, scope and level of commitment. Write a provisional sentence for the headteacher, preserve any unresolved disagreement and name the next document needed."
+}

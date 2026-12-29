@@ -1,0 +1,55 @@
+{
+  "source": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/data_complete.csv",
+  "csv_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+  "completed": 246,
+  "developers": 16,
+  "arm_counts": [
+    110,
+    136
+  ],
+  "missing_post": [
+    7,
+    9
+  ],
+  "pooled_matches_archive": true,
+  "leave_one_developer": {
+    "total_raw_pct": {
+      "min": 26.787041663806875,
+      "max": 41.17819318778599,
+      "n_positive": 16,
+      "n_negative": 0,
+      "n_zero": 0
+    },
+    "total_adjusted_pct": {
+      "min": 15.0871425928437,
+      "max": 24.487826188519417,
+      "n_positive": 16,
+      "n_negative": 0,
+      "n_zero": 0
+    },
+    "initial_raw_pct": {
+      "min": 24.926712235532044,
+      "max": 40.686305831048756,
+      "n_positive": 16,
+      "n_negative": 0,
+      "n_zero": 0
+    },
+    "initial_adjusted_pct": {
+      "min": 14.228958464216635,
+      "max": 26.748724149049924,
+      "n_positive": 16,
+      "n_negative": 0,
+      "n_zero": 0
+    }
+  },
+  "equal_developer_weight": {
+    "developers": 16,
+    "equal_weight_pct": 40.85169192731014,
+    "ratios_above_one": 12,
+    "ratios_below_one": 4,
+    "ratios_equal_one": 0,
+    "fewest_issues": 2,
+    "most_issues": 28
+  },
+  "limits": "Early-2025 external benchmark. Leave-one-developer refits ask whether one developer determines the pooled sign. The equal-developer-weight percentage gives each developer one vote and is a different estimand from the issue-weighted comparison. Neither quantity is a plan for current laboratory operations, a confidence interval, or a ranking."
+}

@@ -1,0 +1,34 @@
+{
+  "arms": [
+    "disallowed",
+    "allowed"
+  ],
+  "completed": 246,
+  "counts": [
+    110,
+    136
+  ],
+  "csv_sha256": "1493fc46dc379b15d2c39273fa7a7ee98767ff0d90dea113f300d7338f165746",
+  "developers": 16,
+  "group_mean": {
+    "adjusted_pct": 18.84,
+    "raw_pct": 33.6716
+  },
+  "hour_allowed": {
+    "adjusted_pct": 22.9422,
+    "raw_pct": 37.4794
+  },
+  "hour_disallowed": {
+    "adjusted_pct": 14.1954,
+    "raw_pct": 28.5979
+  },
+  "initial_only": {
+    "adjusted_pct": 19.8264,
+    "raw_pct": 31.5076
+  },
+  "missing_post_review": [
+    7,
+    9
+  ],
+  "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/data_complete.csv"
+}
