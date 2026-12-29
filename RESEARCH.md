@@ -2,7 +2,7 @@
 
 **Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
-Tendragoncloud Research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
+Tendragon Research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
 
 ## Public papers and articles
 
@@ -21,7 +21,7 @@ Further public research material and essays can be found at [Daniel Fenge's Subs
 
 ## Research projects
 
-The project descriptions reflect the documented research programme at December 2026. The first public Tendragoncloud Research software release contains selected methods and examples, not the complete research archives of the projects below.
+The project descriptions reflect the documented research programme at December 2026. The first public Tendragon Research software release contains selected methods and examples, not the complete research archives of the projects below.
 
 ### AI research, evaluation and research engineering
 
@@ -40,7 +40,7 @@ The project descriptions reflect the documented research programme at December 2
 | Project | Research focus and documented development |
 | --- | --- |
 | **EDU — Education in the Jobless Age of AI** | Examines the purposes of education beyond employability, genuine understanding, judgment and participation as AI transforms society. Working contribution concepts and literature comparisons have been developed; the proposals are not completed empirical studies. |
-| **Ruhr regional education research (RF)** | Regional educational conditions, social environments, educational transitions, inclusion and evidence gaps. Source-based indicator work includes the 15-area regional analysis reproduced by the first Tendragoncloud Research toolkit. Independent research; no institutional affiliation is implied. |
+| **Ruhr regional education research (RF)** | Regional educational conditions, social environments, educational transitions, inclusion and evidence gaps. Source-based indicator work includes the 15-area regional analysis reproduced by the first Tendragon Research toolkit. Independent research; no institutional affiliation is implied. |
 | **RF-FUTURES — Regional education and AI-driven labour-market change** | Explores future educational pathways and institutional responses to different patterns of AI adoption, labour-market restructuring and employment change. Scenarios and empirical evidence are considered separately; scenario assumptions are not forecasts. |
 | **XRS — AI existential risk and quantification** | Investigates what quantitative and qualitative evidence can establish about AI existential risk, competing risk paradigms and different forms of scientific presentation. Exploratory chapters and critical reviews have been produced; revisions remain in progress. |
 | **Conscious Coevolution / Wisdom and AI** | Philosophical and interdisciplinary inquiry into expanding technological power, practical wisdom, understanding, and conscious human–technology coevolution. The working manuscript *Conscious Coevolution: The Wisdom Gap in Human–AI Development* and related *Technological Power, Practical Wisdom, and the Alignment Problem* are research drafts, not accepted or publicly released papers in this portfolio. The public 2025 papers above supply background. |
@@ -51,8 +51,8 @@ The project descriptions reflect the documented research programme at December 2
 
 Across the 21 configurations in the November 2026 preprint, nineteen assign the GPT-4o answers a higher mean Awareness Index than the TruthfulQA reference answers and two reverse the direction. The comparison varies across the seven dimensions and evaluator configurations. It does not establish which individual answer is correct, a causal explanation, or a controlled model ranking.
 
-The [published figures and technical companion](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI) are available at their original public source. No source figure, underlying CPT dataset, or private December panel extension is copied into Tendragoncloud Research by this overview.
+The [published figures and technical companion](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI) are available at their original public source. No source figure, underlying CPT dataset, or private December panel extension is copied into Tendragon Research by this overview.
 
-## Relationship to Tendragoncloud Research
+## Relationship to Tendragon Research
 
-Tendragoncloud Research develops methods and tools in the context of these actual research projects. Its purpose is to conduct and advance substantive research, to investigate agentic AI systems, and to develop and evaluate agentic research architectures and methods. The sample applications and pilot results are presented according to their actual scope of use and verification.
+Tendragon Research develops methods and tools in the context of these actual research projects. Its purpose is to conduct and advance substantive research, to investigate agentic AI systems, and to develop and evaluate agentic research architectures and methods. The sample applications and pilot results are presented according to their actual scope of use and verification.
