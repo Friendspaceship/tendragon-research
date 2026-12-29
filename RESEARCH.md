@@ -1,5 +1,7 @@
 # Research portfolio and publications
 
+**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Schelling Space — Substack](https://tendragoncloud.substack.com/) · [GitHub](https://github.com/Friendspaceship)
+
 DragonCloud Research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
 
 ## Public papers and articles
