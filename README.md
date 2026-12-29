@@ -1,6 +1,16 @@
 # DragonCloud Research
 
-DragonCloud Research is an offline-first toolkit and collection of examples for human–AI research. It brings together evidence checking, independent readings, structured review, and reproducible analysis.
+DragonCloud Research is an independent research and development project focused on agentic AI systems, their use in substantive scientific research, and the development and evaluation of agentic research methods and infrastructure.
+
+The initial release provides an offline-first research toolkit and worked examples from empirical and qualitative research, including evidence verification, independent interpretation, critical review and reproducible quantitative analysis. Some tools have been used in real research or exploratory model experiments; others have only been exercised in limited software tests. This is a developing research environment, not evidence that agentic workflows consistently improve research outcomes.
+
+## Research programme and publications
+
+[Research portfolio and publications](RESEARCH.md) — the broader research programme, including CPT-RED, qualitative research, agentic architectures, model failure analysis, education and philosophical inquiry.
+
+[Stepping into a Fireplace](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI) — the November 2026 exploratory preprint, technical companion, figures, data and reproduction materials.
+
+[Schelling Space — Substack](https://tendragoncloud.substack.com/) — research commentary and essays.
 
 ## Quick start
 
