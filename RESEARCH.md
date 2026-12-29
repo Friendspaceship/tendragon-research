@@ -1,6 +1,6 @@
 # Research portfolio and publications
 
-**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Schelling Space — Substack](https://tendragoncloud.substack.com/) · [GitHub](https://github.com/Friendspaceship)
+**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
 DragonCloud Research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
 
@@ -17,7 +17,7 @@ DragonCloud Research is part of Daniel Fenge's broader independent research prog
 - **[Raising Paradigmatic Awareness: Preliminary Ideas for Paradigm Testing of Generative AI Systems](https://www.academia.edu/144013356/Raising_Paradigmatic_Awareness_Preliminary_Ideas_for_Paradigm_Testing_of_Generative_AI_Systems)** — Daniel Fenge, 2025, exploratory working paper. Introduces paradigmatic closure and early Conventional Paradigm Testing (CPT) ideas as a means of investigating what evaluation systems and reasoning frameworks foreground or exclude. The early test proposals are explicitly exploratory, not validated measurement instruments.
 - **[The Idea of Paradigm Testing of LLMs](https://www.lesswrong.com/posts/R4qBeAHjpFFdEKEe9/the-idea-of-paradigm-testing-of-llms)** — Daniel Fenge, 19 October 2025, public discussion article on LessWrong; [Substack cross-post](https://tendragoncloud.substack.com/p/the-idea-of-paradigm-testing-of-llms), 26 October 2025. Presents the rationale and preliminary experimental ideas behind CPT.
 
-Further public research material and essays can be found at [Schelling Space — Daniel Fenge's Substack](https://tendragoncloud.substack.com/), on [Daniel Fenge's Academia.edu profile](https://independent.academia.edu/DanielFenge) and in the [Epistemic Markers paper repository](https://github.com/Friendspaceship/epistemic-markers2026). The linked papers and articles retain their original publication status and copyright terms; links are not redistribution of the documents or their figures.
+Further public research material and essays can be found at [Daniel Fenge's Substack](https://substack.com/@tendragoncloud), on [Daniel Fenge's Academia.edu profile](https://independent.academia.edu/DanielFenge) and in the [Epistemic Markers paper repository](https://github.com/Friendspaceship/epistemic-markers2026). The linked papers and articles retain their original publication status and copyright terms; links are not redistribution of the documents or their figures.
 
 ## Research projects
 
