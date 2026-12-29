@@ -2,7 +2,7 @@
 
 **Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
-Dragoncloud research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
+Dragoncloud Research is part of Daniel Fenge's broader independent research programme, spanning empirical and conceptual work on AI, the development and evaluation of agentic research methods, and interdisciplinary applications. This overview introduces the research behind the software rather than treating the initial toolkit as the entire project. Some projects have public papers and reproducibility materials; others are ongoing work. Descriptions of the latter do not imply that their working repositories or research records are publicly available.
 
 ## Public papers and articles
 
@@ -53,6 +53,6 @@ Across the 21 configurations in the November 2026 preprint, nineteen assign the 
 
 The [published figures and technical companion](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI) are available at their original public source. No source figure, underlying CPT dataset, or private December panel extension is copied into Dragoncloud by this overview.
 
-## Relationship to Dragoncloud research
+## Relationship to Dragoncloud Research
 
-Dragoncloud research develops methods and tools in the context of these actual research projects. Its purpose is to conduct and advance substantive research, to investigate agentic AI systems, and to develop and evaluate agentic research architectures and methods. The sample applications and pilot results are presented according to their actual scope of use and verification.
+Dragoncloud Research develops methods and tools in the context of these actual research projects. Its purpose is to conduct and advance substantive research, to investigate agentic AI systems, and to develop and evaluate agentic research architectures and methods. The sample applications and pilot results are presented according to their actual scope of use and verification.
