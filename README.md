@@ -1,10 +1,10 @@
-# Dragoncloud Research
+# Tendragoncloud Research
 
 **Agentic research and workflow engineering for quantitative and qualitative research.**
 
 **Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
-Dragoncloud Research is an independent research and development project focused on agentic AI systems, their use in substantive scientific research, and the development and evaluation of agentic research methods and infrastructure.
+Tendragoncloud Research is an independent research and development project focused on agentic AI systems, their use in substantive scientific research, and the development and evaluation of agentic research methods and infrastructure.
 
 The initial release provides an offline-first research toolkit and worked examples from empirical and qualitative research, including evidence verification, independent interpretation, critical review and reproducible quantitative analysis. Some tools have been used in real research or exploratory model experiments; others have only been exercised in limited software tests. This is a developing research environment, not evidence that agentic workflows consistently improve research outcomes.
 
@@ -16,7 +16,7 @@ The empirical and methodological core of this work is the CPT-RED research progr
 
 In parallel, Daniel Fenge's philosophical and interdisciplinary research programme has developed these questions through work on wisdom, alignment and conscious coevolution. The ongoing, unpublished working manuscripts *Technological Power, Practical Wisdom, and the Alignment Problem* and *Conscious Coevolution: The Wisdom Gap in Human–AI Development* ask how humans can exercise and develop judgment as AI capabilities expand, including the capacity to reconsider the ends and assumptions that guide technical and scientific work.
 
-Dragoncloud Research brings this history of empirical research, philosophical inquiry and agentic research practice into a shared engineering environment. Evaluation is one instrument within this broader programme, whose longer-term concern is how artificial intelligence can support human survival, wisdom and flourishing. The project develops practical research methods without reducing the diversity, rigor or capacity for self-correction of inquiry.
+Tendragoncloud Research brings this history of empirical research, philosophical inquiry and agentic research practice into a shared engineering environment. Evaluation is one instrument within this broader programme, whose longer-term concern is how artificial intelligence can support human survival, wisdom and flourishing. The project develops practical research methods without reducing the diversity, rigor or capacity for self-correction of inquiry.
 
 ## Research portfolio and publications
 

@@ -1,4 +1,4 @@
-"""Validate Agentic Research Lab study and task-contract JSON files."""
+"""Validate Tendragoncloud Research study and task-contract JSON files."""
 import argparse
 import json
 from pathlib import Path
