@@ -35,7 +35,9 @@ python3 lab.py packet .runs/schools-first
 
 The Ruhr command prints the calculation and its review brief. The Schools commands open a local manual round and print the material a reader can use. Run the Schools example in a fresh directory for each round. The walkthrough uses files on your machine and needs no model account.
 
-## Workstreams and examples
+## Selected tools and research examples
+
+These are selected tools and examples drawn from several research projects, not an inventory of the research workstreams. See the [research portfolio](RESEARCH.md) for the broader programme.
 
 | Area | Scope |
 | --- | --- |
