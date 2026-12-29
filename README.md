@@ -2,7 +2,7 @@
 
 **Agentic research and workflow engineering for quantitative and qualitative inquiry.**
 
-**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Schelling Space — Substack](https://tendragoncloud.substack.com/) · [GitHub](https://github.com/Friendspaceship)
+**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
 DragonCloud Research is an independent research and development project focused on agentic AI systems, their use in substantive scientific research, and the development and evaluation of agentic research methods and infrastructure.
 
