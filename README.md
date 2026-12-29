@@ -1,6 +1,6 @@
 # DragonCloud Research
 
-**Agentic research and workflow engineering for quantitative and qualitative inquiry.**
+**Agentic research and workflow engineering for quantitative and qualitative research.**
 
 **Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Substack](https://substack.com/@tendragoncloud) · [GitHub](https://github.com/Friendspaceship)
 
