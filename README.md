@@ -1,16 +1,26 @@
 # DragonCloud Research
 
+**Agentic research and workflow engineering for quantitative and qualitative inquiry.**
+
+**Daniel Fenge** — [LinkedIn](https://www.linkedin.com/in/daniel-fenge-850a1a13/) · [Academia.edu](https://independent.academia.edu/DanielFenge) · [Schelling Space — Substack](https://tendragoncloud.substack.com/) · [GitHub](https://github.com/Friendspaceship)
+
 DragonCloud Research is an independent research and development project focused on agentic AI systems, their use in substantive scientific research, and the development and evaluation of agentic research methods and infrastructure.
 
 The initial release provides an offline-first research toolkit and worked examples from empirical and qualitative research, including evidence verification, independent interpretation, critical review and reproducible quantitative analysis. Some tools have been used in real research or exploratory model experiments; others have only been exercised in limited software tests. This is a developing research environment, not evidence that agentic workflows consistently improve research outcomes.
 
-## Research programme and publications
+## Research foundations
 
-[Research portfolio and publications](RESEARCH.md) — the broader research programme, including CPT-RED, qualitative research, agentic architectures, model failure analysis, education and philosophical inquiry.
+The lab builds on Daniel Fenge's research into wisdom, paradigmatic awareness and artificial intelligence, dating back to 2025. [*Technological Advancement and the Wisdom Gap: A Solution to the Fermi Paradox*](https://www.academia.edu/129287971/Technological_Advancement_and_the_Wisdom_Gap_A_Solution_to_the_Fermi_Paradox_Vs_202506011500_) (June 2025) investigated the imbalance between technological capability and the wisdom required to direct it. [*Raising Paradigmatic Awareness: Preliminary Ideas for Paradigm Testing of Generative AI Systems*](https://www.academia.edu/144013356/Raising_paradigmatic_awareness_Preliminary_Ideas_for_Paradigm_Testing_of_Generative_AI_Systems) (2025) and [*The Idea of Paradigm Testing of LLMs*](https://www.lesswrong.com/posts/R4qBeAHjpFFdEKEe9/the-idea-of-paradigm-testing-of-llms) (October 2025) brought these concerns into AI research: how do the assumptions and evaluative frameworks of researchers and AI systems shape what they are able to recognize, question and investigate?
 
-[Stepping into a Fireplace](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI) — the November 2026 exploratory preprint, technical companion, figures, data and reproduction materials.
+The empirical and methodological core of this work is the CPT-RED research programme, initiated in 2025 and continued in 2026. Its work on the Conventional Paradigm Test (CPT), cross-model evaluation, replication and qualitative case analysis led to the February 2026 study [*Judge-Mediated Mapping of Epistemic Structures in TruthfulQA: An Exploratory Study with the CPT Anchor-5 Protocol*](https://github.com/Friendspaceship/epistemic-markers2026/blob/main/manuscript/20260208%20Judge-Mediated%20Mapping%20of%20Epistemic%20Structures%20in%20TruthfulQA%20An%20Exploratory%20Study%20with%20the%20CPT%20Anchor-5%20Protocol%20v15.md) and its substantially expanded November 2026 preprint, [*Stepping into a Fireplace: Judge-Mediated Mapping of Epistemic Compression in TruthfulQA*](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI). The latter compares 21 evaluator configurations on the same corpus of 817 answer pairs using seven epistemic dimensions and qualitative case analysis. It treats the evaluators' differing judgments as part of the phenomenon being investigated, rather than assuming any one model provides a neutral standard.
 
-[Schelling Space — Substack](https://tendragoncloud.substack.com/) — research commentary and essays.
+In parallel, Daniel Fenge's philosophical and interdisciplinary research programme has developed these questions through work on wisdom, alignment and conscious coevolution. The ongoing, unpublished working manuscripts *Technological Power, Practical Wisdom, and the Alignment Problem* and *Conscious Coevolution: The Wisdom Gap in Human–AI Development* ask how humans can exercise and develop judgment as AI capabilities expand, including the capacity to reconsider the ends and assumptions that guide technical and scientific work.
+
+DragonCloud Research brings this history of empirical research, philosophical inquiry and agentic research practice into a shared engineering environment. Evaluation is one instrument within this broader programme, whose longer-term concern is how artificial intelligence can support human survival, wisdom and flourishing. The project develops practical research methods without reducing the diversity, rigor or capacity for self-correction of inquiry.
+
+## Research portfolio and publications
+
+[Explore the research portfolio and publications](RESEARCH.md) — an overview of the research projects, their documented status and public papers, including CPT-RED, qualitative inquiry, local language models, agentic architectures, model failure analysis, education, AI risk and philosophical research.
 
 ## Quick start
 
