@@ -6,6 +6,10 @@ Tendragon Research is part of Daniel Fenge's broader independent research progra
 
 ## Public papers and articles
 
+### 2026 — Research landscape (blog)
+
+- **AI-generated and AI-reviewed bilingual research overview:** Research Agents: From Literature Search to Scientific Question Formulation — a selective overview of agentic approaches to scientific ideation and methods, with primary sources and limitations. [English](articles/2026-12-30-research-agents/en.md) · [Deutsch](articles/2026-12-30-research-agents/de.md). Blog article, not a peer-reviewed paper.
+
 ### 2026 — Empirical AI research
 
 - **[Stepping into a Fireplace: Judge-Mediated Mapping of Epistemic Compression in TruthfulQA](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI)** — Daniel Fenge, exploratory preprint v25.32, 16 November 2026. A substantially expanded study comparing 21 evaluator configurations on the same corpus of 817 reference/GPT-4o answer pairs across seven epistemic dimensions. It investigates how different evaluation frameworks and models make epistemic features visible or obscure them. The observed patterns describe judge-conditioned assessments rather than an objective ranking of answer quality. [Read the paper](https://github.com/Friendspaceship/epistemic-markers2026/blob/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI/20261116_Stepping_into_a_Fireplace_draft25.32_CLI.md) · [PDF](https://github.com/Friendspaceship/epistemic-markers2026/blob/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI/20261116_Stepping_into_a_Fireplace_draft25.32_CLI.pdf) · [Technical companion](https://github.com/Friendspaceship/epistemic-markers2026/blob/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI/20261116_JMM_draft25.32_technical_companion_CLI.md) · [Appendix, figures, data and reproduction instructions](https://github.com/Friendspaceship/epistemic-markers2026/tree/main/20261116_Stepping_into_a_Fireplace_preprint25_32_CLI).
