@@ -45,6 +45,7 @@ These are selected tools and examples drawn from several research projects, not 
 | [Evidence and source recovery](docs/workflow.md#evidence-and-source-recovery) | Verify proposed quotations against source text and distinguish exact editions from related works when auditing searches. |
 | [Ruhr school departures](studies/ruhr/README.md) | Recalculate regional rates and test whether the increase persists when any one locality is removed. |
 | [Coding time with AI assistance](studies/coding_time/README.md) | Reproduce an estimate from the early-2025 METR study and examine its sensitivity to analysis choices. |
+| [Tokenized behavioural patterns (TOK)](studies/tok/README.md) | Technical working report: measurement audit, trajectory error persistence, dialogue repair and limitations. [Deutsch](studies/tok/de.md). |
 | [AI tools in schools](studies/schools/README.md) | Practice revising an interpretation when a longer excerpt from a public parliamentary exchange becomes available. |
 
 The tools began in Agentic Research Lab. The [source and rights notes](docs/provenance.md) identify the earlier work, the external inputs and the terms that apply to them.

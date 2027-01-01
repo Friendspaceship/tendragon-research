@@ -1,0 +1,361 @@
+{
+  "format_version": 1,
+  "date": "2027-01-01",
+  "note": "Selected observational aggregate results. No rows, task IDs, transcripts, or source code. Trajectory statistics are reported from earlier analyses, not recomputed from these margins.",
+  "corpora": {
+    "swe_smith": {
+      "source": "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories",
+      "upstream_revision": null,
+      "model": "claude-3-7-sonnet-20250219",
+      "trajectories": 900,
+      "paired_turns": 29707,
+      "slices": [
+        {
+          "split": "ticks",
+          "offset": 0,
+          "count": 100,
+          "bytes": 15576307,
+          "sha256": "984ee1bcf9f0a6a0fd5eb8b7b203920fcaa6b199c05b41e9aa4d38d9599b6f2e"
+        },
+        {
+          "split": "ticks",
+          "offset": 100,
+          "count": 100,
+          "bytes": 17224297,
+          "sha256": "50147b5b4082b2e9bbcf1b175c42d60683cd83555b4dab3bd5ed309f78166a53"
+        },
+        {
+          "split": "ticks",
+          "offset": 200,
+          "count": 100,
+          "bytes": 15126322,
+          "sha256": "a20b651d49b947755b5de9506eb9d7342a7a18d6ebf803d74cf5c0ee2ae1aa06"
+        },
+        {
+          "split": "tool",
+          "offset": 0,
+          "count": 100,
+          "bytes": 12401733,
+          "sha256": "e1825539779b931371e740c414054b42246acfed07e55cb122051c611afaacdc"
+        },
+        {
+          "split": "tool",
+          "offset": 100,
+          "count": 100,
+          "bytes": 14520951,
+          "sha256": "e35a46336e569d268c3f30afbdd273a7078496792ce222acf122377ad8d45d87"
+        },
+        {
+          "split": "tool",
+          "offset": 200,
+          "count": 100,
+          "bytes": 13900500,
+          "sha256": "64e398f0db44c9460147d6fbffe737a8704460fed0af31fb6fbcbfc1ab994471"
+        },
+        {
+          "split": "xml",
+          "offset": 0,
+          "count": 100,
+          "bytes": 11472095,
+          "sha256": "810bf942addfd73dbbab8fd375cc61c8b162451485d33b8bd1f07be7c7fa0790"
+        },
+        {
+          "split": "xml",
+          "offset": 100,
+          "count": 100,
+          "bytes": 12465344,
+          "sha256": "409717044a887fcdeeffea79f178de8a7ea5511f35c4493cbd748a461bd9c6c5"
+        },
+        {
+          "split": "xml",
+          "offset": 200,
+          "count": 100,
+          "bytes": 13180519,
+          "sha256": "e02d7089e313e06b757450545e6cd5b03021855207c53f250162218d6919037a"
+        }
+      ],
+      "split_observations": {
+        "tool": 7838,
+        "xml": 9538,
+        "ticks": 12331
+      }
+    },
+    "openhands": {
+      "source": "https://huggingface.co/datasets/SWE-Gym/OpenHands-Sampled-Trajectories",
+      "upstream_revision": null,
+      "model": "gpt-4o-2024-08-06",
+      "trajectories": 480,
+      "observed_tool_turns": 7108,
+      "flagged": 1494,
+      "active_turns": 3665,
+      "active_flagged": 1133,
+      "slices": [
+        {
+          "split": "train.raw",
+          "offset": 0,
+          "count": 80,
+          "bytes": 984484,
+          "sha256": "71e4fd82f86912a507ac6428be9e0a0917f502012b6fc62dbd2d4749f4e52f4b"
+        },
+        {
+          "split": "train.raw",
+          "offset": 500,
+          "count": 80,
+          "bytes": 996740,
+          "sha256": "57ca8bb4bc9487f9de80412aea4ddb6e80a75308b509c526bc617d7c13c8c4d7"
+        },
+        {
+          "split": "train.raw",
+          "offset": 1500,
+          "count": 80,
+          "bytes": 16244114,
+          "sha256": "fe41cc46f9b2dbdf949a9202c6d47122d416c2749ca909141d3747fd9cb24484"
+        },
+        {
+          "split": "train.raw",
+          "offset": 2500,
+          "count": 80,
+          "bytes": 8809931,
+          "sha256": "1f96df0fd365c4124deccca7cd07ce19d51b49d0347ce60ee89fda16341fe43c"
+        },
+        {
+          "split": "train.raw",
+          "offset": 3500,
+          "count": 80,
+          "bytes": 22246188,
+          "sha256": "37e1d931950d164f5e2166a934626f3741cfcc0e75f7cdaa326956a4ee00ab0d"
+        },
+        {
+          "split": "train.raw",
+          "offset": 4500,
+          "count": 80,
+          "bytes": 15651141,
+          "sha256": "31d7db0c3d1737a20342beeab60602593ca7e501fdb2c77a9411deaedc5b207b"
+        }
+      ]
+    },
+    "hh_rlhf": {
+      "source": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
+      "upstream_revision": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+      "subsets": [
+        {
+          "subset": "helpful-base",
+          "split": "test",
+          "rows": 2354
+        },
+        {
+          "subset": "helpful-online",
+          "split": "test",
+          "rows": 1137
+        },
+        {
+          "subset": "helpful-rejection-sampled",
+          "split": "test",
+          "rows": 2749
+        },
+        {
+          "subset": "helpful-online",
+          "split": "train",
+          "rows": 22007
+        }
+      ],
+      "rows": 28247,
+      "unique_chosen_triples": 23985,
+      "rule_selected_corrections": 283,
+      "independent_verification_evidence": 0
+    }
+  },
+  "measurement": {
+    "legacy_flags": 10002,
+    "revised_labels": {
+      "known_execution_error": 2727,
+      "valid_non_error_output": 26755,
+      "intentional_nonzero_probe": 132,
+      "ambiguous_unknown": 93
+    },
+    "legacy_unextracted_actions": 21869,
+    "reference_audit": {
+      "n": 180,
+      "seed": 20261231,
+      "labels": {
+        "non_error": 149,
+        "intentional_probe": 14,
+        "execution_error": 12,
+        "ambiguous": 5
+      },
+      "confusion_order": [
+        "TP",
+        "FP",
+        "FN",
+        "TN"
+      ],
+      "counts": {
+        "all_legacy": [
+          10,
+          80,
+          2,
+          88
+        ],
+        "all_revised": [
+          12,
+          5,
+          0,
+          163
+        ],
+        "excluding_ambiguous_legacy": [
+          10,
+          75,
+          2,
+          88
+        ],
+        "excluding_ambiguous_revised": [
+          12,
+          2,
+          0,
+          161
+        ]
+      }
+    }
+  },
+  "mixed_active": {
+    "swe_smith": {
+      "turns": 21757,
+      "flags": 2590,
+      "full_mh_or": 1.0383,
+      "full_permutation_mean": 0.7944,
+      "full_p_upper": 0.015,
+      "full_bootstrap_ci": [
+        0.41,
+        1.97
+      ],
+      "repeat_removed_exposure_retained_mh_or": 0.6246,
+      "reconstructed_mh_or": 0.6367,
+      "reconstructed_permutation_mean": 0.7899,
+      "reconstructed_p_upper": 0.945,
+      "reconstructed_bootstrap_ci": [
+        0.37,
+        0.99
+      ],
+      "permutations": 200,
+      "trajectory_bootstrap": 300,
+      "seed": 20261231,
+      "exposed_after_two_or_more": {
+        "repeats": {
+          "n": 31,
+          "flags": 30
+        },
+        "other": {
+          "n": 196,
+          "flags": 35
+        },
+        "influential_trajectory": {
+          "n": 30,
+          "flags": 29
+        }
+      }
+    },
+    "openhands": {
+      "turns": 3665,
+      "flags": 1133,
+      "full_mh_or": 1.0039,
+      "full_permutation_mean": 0.761,
+      "full_p_upper": 0.014,
+      "repeat_removed_exposure_retained_mh_or": 0.7679,
+      "permutations": 500,
+      "repeat_exposures": {
+        "n": 37,
+        "flags": 37
+      }
+    }
+  },
+  "shell": {
+    "all_turns": 12532,
+    "full_lag1_mh_or": 1.7409,
+    "repeat_removed_lag1_mh_or": 0.585,
+    "repeat_removed_lag1_permutation_mean": 0.5105,
+    "strict_active_turns": 9222,
+    "strict_active_flags": 2211,
+    "strict_repeat_removed_deep_streak": {
+      "mh_or": 0.4872,
+      "permutation_mean": 0.4338,
+      "p_upper": 0.219
+    },
+    "strict_repeat_removed_lag1": {
+      "mh_or": 0.7026,
+      "permutation_mean": 0.4188,
+      "p_upper": 0.005
+    },
+    "transition_margins": {
+      "literal_or_no_recorded_edit": {
+        "prior_flag": {
+          "n": 3,
+          "flags": 3
+        },
+        "prior_flag_absent": {
+          "n": 80,
+          "flags": 2
+        }
+      },
+      "same_command_after_recorded_edit": {
+        "prior_flag": {
+          "n": 1357,
+          "flags": 688
+        },
+        "prior_flag_absent": {
+          "n": 1789,
+          "flags": 105
+        }
+      },
+      "different_command": {
+        "prior_flag": {
+          "n": 847,
+          "flags": 278
+        },
+        "prior_flag_absent": {
+          "n": 7556,
+          "flags": 1148
+        }
+      }
+    }
+  },
+  "dialogue": {
+    "audit_n": 50,
+    "counts_order": [
+      "both_positive",
+      "heuristic_only_positive",
+      "model_only_positive",
+      "both_negative"
+    ],
+    "counts": {
+      "acknowledgment": [
+        25,
+        0,
+        7,
+        18
+      ],
+      "substantive_repair": [
+        19,
+        24,
+        2,
+        5
+      ],
+      "persisting_or_new_failure": [
+        5,
+        1,
+        27,
+        17
+      ],
+      "evaluative_frustrated_wording": [
+        8,
+        5,
+        4,
+        33
+      ]
+    },
+    "original_unvalidated_heuristic_counts": {
+      "repair": 226,
+      "persisting_or_new_failure": 42,
+      "frustrated": 13
+    }
+  }
+}
